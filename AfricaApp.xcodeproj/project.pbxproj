@@ -6,17 +6,47 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		291B4CCD2E7DADB4008528AE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CCA2E7DADB4008528AE /* Assets.xcassets */; };
+		291B4CCE2E7DADB4008528AE /* AfricaAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 291B4CC92E7DADB4008528AE /* AfricaAppApp.swift */; };
+		291B4CCF2E7DADB4008528AE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 291B4CCB2E7DADB4008528AE /* ContentView.swift */; };
+		291B4CDB2E7DAEE5008528AE /* elephant.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CD12E7DAEE5008528AE /* elephant.mp4 */; };
+		291B4CDC2E7DAEE5008528AE /* gorilla.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CD32E7DAEE5008528AE /* gorilla.mp4 */; };
+		291B4CDD2E7DAEE5008528AE /* cheetah.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CD02E7DAEE5008528AE /* cheetah.mp4 */; };
+		291B4CDE2E7DAEE5008528AE /* giraffe.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CD22E7DAEE5008528AE /* giraffe.mp4 */; };
+		291B4CDF2E7DAEE5008528AE /* hippo.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CD42E7DAEE5008528AE /* hippo.mp4 */; };
+		291B4CE02E7DAEE5008528AE /* lion.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CD52E7DAEE5008528AE /* lion.mp4 */; };
+		291B4CE12E7DAEE5008528AE /* lioness.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CD62E7DAEE5008528AE /* lioness.mp4 */; };
+		291B4CE22E7DAEE5008528AE /* rhino.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CD82E7DAEE5008528AE /* rhino.mp4 */; };
+		291B4CE32E7DAEE5008528AE /* zebra.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CD92E7DAEE5008528AE /* zebra.mp4 */; };
+		291B4CE42E7DAEE5008528AE /* ostrich.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CD72E7DAEE5008528AE /* ostrich.mp4 */; };
+		291B4CEA2E7DAF41008528AE /* animals.json in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CE62E7DAF41008528AE /* animals.json */; };
+		291B4CEB2E7DAF41008528AE /* covers.json in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CE72E7DAF41008528AE /* covers.json */; };
+		291B4CEC2E7DAF41008528AE /* videos.json in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CE92E7DAF41008528AE /* videos.json */; };
+		291B4CED2E7DAF41008528AE /* locations.json in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CE82E7DAF41008528AE /* locations.json */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		291B4CBB2E7DAD85008528AE /* AfricaApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AfricaApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		291B4CC92E7DADB4008528AE /* AfricaAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AfricaAppApp.swift; sourceTree = "<group>"; };
+		291B4CCA2E7DADB4008528AE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		291B4CCB2E7DADB4008528AE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		291B4CD02E7DAEE5008528AE /* cheetah.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = cheetah.mp4; sourceTree = "<group>"; };
+		291B4CD12E7DAEE5008528AE /* elephant.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = elephant.mp4; sourceTree = "<group>"; };
+		291B4CD22E7DAEE5008528AE /* giraffe.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = giraffe.mp4; sourceTree = "<group>"; };
+		291B4CD32E7DAEE5008528AE /* gorilla.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = gorilla.mp4; sourceTree = "<group>"; };
+		291B4CD42E7DAEE5008528AE /* hippo.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = hippo.mp4; sourceTree = "<group>"; };
+		291B4CD52E7DAEE5008528AE /* lion.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = lion.mp4; sourceTree = "<group>"; };
+		291B4CD62E7DAEE5008528AE /* lioness.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = lioness.mp4; sourceTree = "<group>"; };
+		291B4CD72E7DAEE5008528AE /* ostrich.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = ostrich.mp4; sourceTree = "<group>"; };
+		291B4CD82E7DAEE5008528AE /* rhino.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = rhino.mp4; sourceTree = "<group>"; };
+		291B4CD92E7DAEE5008528AE /* zebra.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = zebra.mp4; sourceTree = "<group>"; };
+		291B4CE62E7DAF41008528AE /* animals.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = animals.json; sourceTree = "<group>"; };
+		291B4CE72E7DAF41008528AE /* covers.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = covers.json; sourceTree = "<group>"; };
+		291B4CE82E7DAF41008528AE /* locations.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = locations.json; sourceTree = "<group>"; };
+		291B4CE92E7DAF41008528AE /* videos.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = videos.json; sourceTree = "<group>"; };
+		291B4CF02E7DB050008528AE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		291B4CBD2E7DAD85008528AE /* AfricaApp */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = AfricaApp;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		291B4CB82E7DAD85008528AE /* Frameworks */ = {
@@ -32,7 +62,7 @@
 		291B4CB22E7DAD85008528AE = {
 			isa = PBXGroup;
 			children = (
-				291B4CBD2E7DAD85008528AE /* AfricaApp */,
+				291B4CCC2E7DADB4008528AE /* AfricaApp */,
 				291B4CBC2E7DAD85008528AE /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +73,63 @@
 				291B4CBB2E7DAD85008528AE /* AfricaApp.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		291B4CCC2E7DADB4008528AE /* AfricaApp */ = {
+			isa = PBXGroup;
+			children = (
+				291B4CF02E7DB050008528AE /* Info.plist */,
+				291B4CEF2E7DAF52008528AE /* Model */,
+				291B4CEE2E7DAF4E008528AE /* View */,
+				291B4CCA2E7DADB4008528AE /* Assets.xcassets */,
+				291B4CC92E7DADB4008528AE /* AfricaAppApp.swift */,
+				291B4CCB2E7DADB4008528AE /* ContentView.swift */,
+				291B4CE52E7DAF2D008528AE /* Data */,
+				291B4CDA2E7DAEE5008528AE /* video */,
+			);
+			path = AfricaApp;
+			sourceTree = "<group>";
+		};
+		291B4CDA2E7DAEE5008528AE /* video */ = {
+			isa = PBXGroup;
+			children = (
+				291B4CD02E7DAEE5008528AE /* cheetah.mp4 */,
+				291B4CD12E7DAEE5008528AE /* elephant.mp4 */,
+				291B4CD22E7DAEE5008528AE /* giraffe.mp4 */,
+				291B4CD32E7DAEE5008528AE /* gorilla.mp4 */,
+				291B4CD42E7DAEE5008528AE /* hippo.mp4 */,
+				291B4CD52E7DAEE5008528AE /* lion.mp4 */,
+				291B4CD62E7DAEE5008528AE /* lioness.mp4 */,
+				291B4CD72E7DAEE5008528AE /* ostrich.mp4 */,
+				291B4CD82E7DAEE5008528AE /* rhino.mp4 */,
+				291B4CD92E7DAEE5008528AE /* zebra.mp4 */,
+			);
+			path = video;
+			sourceTree = "<group>";
+		};
+		291B4CE52E7DAF2D008528AE /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				291B4CE62E7DAF41008528AE /* animals.json */,
+				291B4CE72E7DAF41008528AE /* covers.json */,
+				291B4CE82E7DAF41008528AE /* locations.json */,
+				291B4CE92E7DAF41008528AE /* videos.json */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		291B4CEE2E7DAF4E008528AE /* View */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		291B4CEF2E7DAF52008528AE /* Model */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Model;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +146,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				291B4CBD2E7DAD85008528AE /* AfricaApp */,
 			);
 			name = AfricaApp;
 			packageProductDependencies = (
@@ -109,6 +193,21 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				291B4CDB2E7DAEE5008528AE /* elephant.mp4 in Resources */,
+				291B4CDC2E7DAEE5008528AE /* gorilla.mp4 in Resources */,
+				291B4CDD2E7DAEE5008528AE /* cheetah.mp4 in Resources */,
+				291B4CDE2E7DAEE5008528AE /* giraffe.mp4 in Resources */,
+				291B4CDF2E7DAEE5008528AE /* hippo.mp4 in Resources */,
+				291B4CE02E7DAEE5008528AE /* lion.mp4 in Resources */,
+				291B4CE12E7DAEE5008528AE /* lioness.mp4 in Resources */,
+				291B4CE22E7DAEE5008528AE /* rhino.mp4 in Resources */,
+				291B4CE32E7DAEE5008528AE /* zebra.mp4 in Resources */,
+				291B4CEA2E7DAF41008528AE /* animals.json in Resources */,
+				291B4CEB2E7DAF41008528AE /* covers.json in Resources */,
+				291B4CEC2E7DAF41008528AE /* videos.json in Resources */,
+				291B4CED2E7DAF41008528AE /* locations.json in Resources */,
+				291B4CE42E7DAEE5008528AE /* ostrich.mp4 in Resources */,
+				291B4CCD2E7DADB4008528AE /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +218,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				291B4CCE2E7DADB4008528AE /* AfricaAppApp.swift in Sources */,
+				291B4CCF2E7DADB4008528AE /* ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,11 +357,13 @@
 				DEVELOPMENT_TEAM = BL7L4PWZN6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AfricaApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -288,11 +391,13 @@
 				DEVELOPMENT_TEAM = BL7L4PWZN6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AfricaApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
