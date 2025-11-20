@@ -8,12 +8,15 @@
 import SwiftUI
 
 struct CoverImageView: View {
+  // property containing decoded json
+  let coverImages: [CoverImage] = Bundle.main.decode("covers.json")
+
     var body: some View {
       TabView {
-        ForEach(0..<5) { item in
-          Image(.coverLion)
+        ForEach(coverImages) { item in
+          Image(item.name)
             .resizable()
-            .scaledToFit()
+            .scaledToFill()
         }
       }
       .tabViewStyle(.page)

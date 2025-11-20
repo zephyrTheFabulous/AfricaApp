@@ -8,6 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		2907E4422E7DBBE400F650C5 /* CoverImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2907E4412E7DBBE400F650C5 /* CoverImageView.swift */; };
+		290F80F42ECF699100A7B000 /* CoverImageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 290F80F32ECF698E00A7B000 /* CoverImageModel.swift */; };
+		290F80F72ECF755000A7B000 /* CodableBundleExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 290F80F62ECF755000A7B000 /* CodableBundleExtension.swift */; };
 		291B4CCD2E7DADB4008528AE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 291B4CCA2E7DADB4008528AE /* Assets.xcassets */; };
 		291B4CCE2E7DADB4008528AE /* AfricaAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 291B4CC92E7DADB4008528AE /* AfricaAppApp.swift */; };
 		291B4CCF2E7DADB4008528AE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 291B4CCB2E7DADB4008528AE /* ContentView.swift */; };
@@ -33,6 +35,8 @@
 
 /* Begin PBXFileReference section */
 		2907E4412E7DBBE400F650C5 /* CoverImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverImageView.swift; sourceTree = "<group>"; };
+		290F80F32ECF698E00A7B000 /* CoverImageModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverImageModel.swift; sourceTree = "<group>"; };
+		290F80F62ECF755000A7B000 /* CodableBundleExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodableBundleExtension.swift; sourceTree = "<group>"; };
 		291B4CBB2E7DAD85008528AE /* AfricaApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AfricaApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		291B4CC92E7DADB4008528AE /* AfricaAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AfricaAppApp.swift; sourceTree = "<group>"; };
 		291B4CCA2E7DADB4008528AE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -77,6 +81,14 @@
 			path = Component;
 			sourceTree = "<group>";
 		};
+		290F80F52ECF753B00A7B000 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				290F80F62ECF755000A7B000 /* CodableBundleExtension.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
 		291B4CB22E7DAD85008528AE = {
 			isa = PBXGroup;
 			children = (
@@ -96,6 +108,7 @@
 		291B4CCC2E7DADB4008528AE /* AfricaApp */ = {
 			isa = PBXGroup;
 			children = (
+				290F80F52ECF753B00A7B000 /* Extension */,
 				2907E4402E7DBBD300F650C5 /* Component */,
 				291B4CE52E7DAF2D008528AE /* Data */,
 				291B4CEF2E7DAF52008528AE /* Model */,
@@ -103,7 +116,6 @@
 				291B4CCA2E7DADB4008528AE /* Assets.xcassets */,
 				291B4CF02E7DB050008528AE /* Info.plist */,
 				291B4CC92E7DADB4008528AE /* AfricaAppApp.swift */,
-				291B4CCB2E7DADB4008528AE /* ContentView.swift */,
 				291B4CDA2E7DAEE5008528AE /* video */,
 			);
 			path = AfricaApp;
@@ -140,10 +152,11 @@
 		291B4CEE2E7DAF4E008528AE /* View */ = {
 			isa = PBXGroup;
 			children = (
+				291B4CF72E7DB1C1008528AE /* MainView.swift */,
+				291B4CCB2E7DADB4008528AE /* ContentView.swift */,
 				291B4CF12E7DB193008528AE /* VideoListView.swift */,
 				291B4CF32E7DB1A8008528AE /* MapView.swift */,
 				291B4CF52E7DB1B3008528AE /* GalleryView.swift */,
-				291B4CF72E7DB1C1008528AE /* MainView.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -151,6 +164,7 @@
 		291B4CEF2E7DAF52008528AE /* Model */ = {
 			isa = PBXGroup;
 			children = (
+				290F80F32ECF698E00A7B000 /* CoverImageModel.swift */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -243,11 +257,13 @@
 			files = (
 				291B4CCE2E7DADB4008528AE /* AfricaAppApp.swift in Sources */,
 				291B4CF82E7DB1C1008528AE /* MainView.swift in Sources */,
+				290F80F42ECF699100A7B000 /* CoverImageModel.swift in Sources */,
 				2907E4422E7DBBE400F650C5 /* CoverImageView.swift in Sources */,
 				291B4CF42E7DB1A8008528AE /* MapView.swift in Sources */,
 				291B4CCF2E7DADB4008528AE /* ContentView.swift in Sources */,
 				291B4CF22E7DB193008528AE /* VideoListView.swift in Sources */,
 				291B4CF62E7DB1B3008528AE /* GalleryView.swift in Sources */,
+				290F80F72ECF755000A7B000 /* CodableBundleExtension.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
