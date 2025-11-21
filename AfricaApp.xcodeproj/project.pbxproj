@@ -32,6 +32,7 @@
 		291B4CF62E7DB1B3008528AE /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 291B4CF52E7DB1B3008528AE /* GalleryView.swift */; };
 		291B4CF82E7DB1C1008528AE /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 291B4CF72E7DB1C1008528AE /* MainView.swift */; };
 		293163312ED113BB003DCED2 /* AnimalListItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293163302ED113BB003DCED2 /* AnimalListItemView.swift */; };
+		293163332ED11644003DCED2 /* AnimalModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293163322ED11644003DCED2 /* AnimalModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -62,6 +63,7 @@
 		291B4CF52E7DB1B3008528AE /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
 		291B4CF72E7DB1C1008528AE /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
 		293163302ED113BB003DCED2 /* AnimalListItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalListItemView.swift; sourceTree = "<group>"; };
+		293163322ED11644003DCED2 /* AnimalModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -168,6 +170,7 @@
 			isa = PBXGroup;
 			children = (
 				290F80F32ECF698E00A7B000 /* CoverImageModel.swift */,
+				293163322ED11644003DCED2 /* AnimalModel.swift */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -263,6 +266,7 @@
 				291B4CF82E7DB1C1008528AE /* MainView.swift in Sources */,
 				290F80F42ECF699100A7B000 /* CoverImageModel.swift in Sources */,
 				2907E4422E7DBBE400F650C5 /* CoverImageView.swift in Sources */,
+				293163332ED11644003DCED2 /* AnimalModel.swift in Sources */,
 				291B4CF42E7DB1A8008528AE /* MapView.swift in Sources */,
 				291B4CCF2E7DADB4008528AE /* ContentView.swift in Sources */,
 				291B4CF22E7DB193008528AE /* VideoListView.swift in Sources */,
