@@ -8,12 +8,18 @@
 import SwiftUI
 
 struct ContentView: View {
+  let animals: [Animal] = Bundle.main.decode("animals.json")
+
     var body: some View {
       NavigationStack {
         List {
           CoverImageView()
             .frame(height: 300)
             .listRowInsets(EdgeInsets(.zero))
+
+          ForEach(animals) { animal in
+            AnimalListItemView(animal: animal)
+          }
         } //: LIST
       .navigationTitle("Africa")
       .navigationBarTitleDisplayMode(.large)
