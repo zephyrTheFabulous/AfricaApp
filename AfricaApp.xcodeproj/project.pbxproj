@@ -33,6 +33,7 @@
 		291B4CF82E7DB1C1008528AE /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 291B4CF72E7DB1C1008528AE /* MainView.swift */; };
 		293163312ED113BB003DCED2 /* AnimalListItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293163302ED113BB003DCED2 /* AnimalListItemView.swift */; };
 		293163332ED11644003DCED2 /* AnimalModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293163322ED11644003DCED2 /* AnimalModel.swift */; };
+		295DCCC42ED63F41007C8E88 /* AnimalDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 295DCCC32ED63F41007C8E88 /* AnimalDetailView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -64,6 +65,7 @@
 		291B4CF72E7DB1C1008528AE /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
 		293163302ED113BB003DCED2 /* AnimalListItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalListItemView.swift; sourceTree = "<group>"; };
 		293163322ED11644003DCED2 /* AnimalModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalModel.swift; sourceTree = "<group>"; };
+		295DCCC32ED63F41007C8E88 /* AnimalDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -82,6 +84,7 @@
 			children = (
 				2907E4412E7DBBE400F650C5 /* CoverImageView.swift */,
 				293163302ED113BB003DCED2 /* AnimalListItemView.swift */,
+				295DCCC32ED63F41007C8E88 /* AnimalDetailView.swift */,
 			);
 			path = Component;
 			sourceTree = "<group>";
@@ -115,9 +118,9 @@
 			children = (
 				290F80F52ECF753B00A7B000 /* Extension */,
 				2907E4402E7DBBD300F650C5 /* Component */,
-				291B4CE52E7DAF2D008528AE /* Data */,
 				291B4CEF2E7DAF52008528AE /* Model */,
 				291B4CEE2E7DAF4E008528AE /* View */,
+				291B4CE52E7DAF2D008528AE /* Data */,
 				291B4CCA2E7DADB4008528AE /* Assets.xcassets */,
 				291B4CF02E7DB050008528AE /* Info.plist */,
 				291B4CC92E7DADB4008528AE /* AfricaAppApp.swift */,
@@ -266,6 +269,7 @@
 				291B4CF82E7DB1C1008528AE /* MainView.swift in Sources */,
 				290F80F42ECF699100A7B000 /* CoverImageModel.swift in Sources */,
 				2907E4422E7DBBE400F650C5 /* CoverImageView.swift in Sources */,
+				295DCCC42ED63F41007C8E88 /* AnimalDetailView.swift in Sources */,
 				293163332ED11644003DCED2 /* AnimalModel.swift in Sources */,
 				291B4CF42E7DB1A8008528AE /* MapView.swift in Sources */,
 				291B4CCF2E7DADB4008528AE /* ContentView.swift in Sources */,
