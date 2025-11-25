@@ -20,10 +20,30 @@ struct AnimalDetailView: View {
           .scaledToFit()
 
         // TITLE
+        Text(animal.name.uppercased())
+          .font(.largeTitle)
+          .fontWeight(.heavy)
+          .multilineTextAlignment(.center)
+          .padding(.vertical, 8)
+          .foregroundStyle(.primary)
+          .background(
+            Color.accentColor
+              .frame(height: 6)
+              .offset(y: 24)
+          )
 
         // HEADLINE
+        Text(animal.headline)
+          .font(.headline)
+          .multilineTextAlignment(.leading)
+          .foregroundStyle(.accent)
+          .padding(.horizontal, 16)
 
         // GALLERY
+        Group {
+          HeadingView(headingImage: "photo.on.rectangle.angled", headingText: "Wilderness in Pictures")
+        }
+        .padding(.horizontal, 16)
 
         // FACTS
 
