@@ -55,6 +55,13 @@ struct AnimalDetailView: View {
         .padding(.horizontal, 16)
 
         // DESCRIPTION
+        Group {
+          HeadingView(headingImage: "info.circle", headingText: "All about \(animal.name)")
+          Text(animal.description)
+            .multilineTextAlignment(.leading)
+            .layoutPriority(1)
+        }
+        .padding(.horizontal, 16)
 
         // MAP
 
