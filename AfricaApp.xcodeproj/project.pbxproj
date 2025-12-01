@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		29024C5F2EDE240B00D53C3E /* InsetFactView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29024C5E2EDE240B00D53C3E /* InsetFactView.swift */; };
 		2907E4422E7DBBE400F650C5 /* CoverImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2907E4412E7DBBE400F650C5 /* CoverImageView.swift */; };
 		290F80F42ECF699100A7B000 /* CoverImageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 290F80F32ECF698E00A7B000 /* CoverImageModel.swift */; };
 		290F80F72ECF755000A7B000 /* CodableBundleExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 290F80F62ECF755000A7B000 /* CodableBundleExtension.swift */; };
@@ -39,6 +40,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		29024C5E2EDE240B00D53C3E /* InsetFactView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsetFactView.swift; sourceTree = "<group>"; };
 		2907E4412E7DBBE400F650C5 /* CoverImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverImageView.swift; sourceTree = "<group>"; };
 		290F80F32ECF698E00A7B000 /* CoverImageModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverImageModel.swift; sourceTree = "<group>"; };
 		290F80F62ECF755000A7B000 /* CodableBundleExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodableBundleExtension.swift; sourceTree = "<group>"; };
@@ -91,6 +93,7 @@
 				295DCCC32ED63F41007C8E88 /* AnimalDetailView.swift */,
 				295DCCC52ED6430E007C8E88 /* HeadingView.swift */,
 				295DCCC72ED6447F007C8E88 /* InsetGalleryView.swift */,
+				29024C5E2EDE240B00D53C3E /* InsetFactView.swift */,
 			);
 			path = Component;
 			sourceTree = "<group>";
@@ -273,6 +276,7 @@
 				291B4CCE2E7DADB4008528AE /* AfricaAppApp.swift in Sources */,
 				293163312ED113BB003DCED2 /* AnimalListItemView.swift in Sources */,
 				291B4CF82E7DB1C1008528AE /* MainView.swift in Sources */,
+				29024C5F2EDE240B00D53C3E /* InsetFactView.swift in Sources */,
 				290F80F42ECF699100A7B000 /* CoverImageModel.swift in Sources */,
 				2907E4422E7DBBE400F650C5 /* CoverImageView.swift in Sources */,
 				295DCCC42ED63F41007C8E88 /* AnimalDetailView.swift in Sources */,

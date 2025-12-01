@@ -26,6 +26,6 @@ struct HeadingView: View {
 }
 
 #Preview(traits: .sizeThatFitsLayout) {
-  HeadingView(headingImage: "photo.on.rectangle.angled", headingText: "Wilderness in Picures")
+  HeadingView(headingImage: "photo.on.rectangle.angled", headingText: "Wilderness in Pictures")
     .padding()
 }
