@@ -64,6 +64,11 @@ struct AnimalDetailView: View {
         .padding(.horizontal, 16)
 
         // MAP
+        Group {
+          HeadingView(headingImage: "map", headingText: "National Parks")
+          InsetMapView()
+        }
+        .padding(.horizontal, 16)
 
         // LINK
       }
