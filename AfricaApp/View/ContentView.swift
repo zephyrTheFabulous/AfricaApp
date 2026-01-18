@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ContentView: View {
-  let animals: [Animal] = Bundle.main.decode("animals.json")
+  let animals: [Animal] = Bundle.main.decode("animals.json") // for list iteration through json array
 
   var body: some View {
     NavigationStack {

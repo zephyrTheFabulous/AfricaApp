@@ -24,7 +24,7 @@ struct AnimalListItemView: View {
           .fontWeight(.heavy)
           .foregroundStyle(.accent)
 
-        Text(animal.description)
+        Text(animal.headline)
           .font(.footnote)
           .multilineTextAlignment(.leading)
           .lineLimit(2)
@@ -36,6 +36,7 @@ struct AnimalListItemView: View {
 
 #Preview(traits: .sizeThatFitsLayout) {
   let animals: [Animal] = Bundle.main.decode("animals.json")
+    // just for preview
 
   AnimalListItemView(animal: animals[0])
   .padding()

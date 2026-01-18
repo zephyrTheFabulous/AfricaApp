@@ -71,6 +71,12 @@ struct AnimalDetailView: View {
         .padding(.horizontal, 16)
 
         // LINK
+        Group {
+          HeadingView(headingImage: "books.vertical", headingText: "Learn More")
+
+          ExternalWeblinkView(animal: animal)
+        }
+        .padding(.horizontal, 16)
       }
       .navigationTitle("Learn about \(animal.name)")
       .navigationBarTitleDisplayMode(.inline)

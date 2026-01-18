@@ -7,6 +7,7 @@
 
 import SwiftUI
 
+// used in AnimalDetailView
 struct HeadingView: View {
   var headingImage: String
   var headingText: String

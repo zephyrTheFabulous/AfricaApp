@@ -38,6 +38,7 @@
 		295DCCC42ED63F41007C8E88 /* AnimalDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 295DCCC32ED63F41007C8E88 /* AnimalDetailView.swift */; };
 		295DCCC62ED6430E007C8E88 /* HeadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 295DCCC52ED6430E007C8E88 /* HeadingView.swift */; };
 		295DCCC82ED6447F007C8E88 /* InsetGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 295DCCC72ED6447F007C8E88 /* InsetGalleryView.swift */; };
+		29DD0D112F1D7F1F00FD0093 /* ExternalWeblinkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29DD0D102F1D7F1F00FD0093 /* ExternalWeblinkView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -74,6 +75,7 @@
 		295DCCC32ED63F41007C8E88 /* AnimalDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalDetailView.swift; sourceTree = "<group>"; };
 		295DCCC52ED6430E007C8E88 /* HeadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadingView.swift; sourceTree = "<group>"; };
 		295DCCC72ED6447F007C8E88 /* InsetGalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsetGalleryView.swift; sourceTree = "<group>"; };
+		29DD0D102F1D7F1F00FD0093 /* ExternalWeblinkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalWeblinkView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -97,6 +99,7 @@
 				295DCCC72ED6447F007C8E88 /* InsetGalleryView.swift */,
 				29024C5E2EDE240B00D53C3E /* InsetFactView.swift */,
 				29024C602EDE2B2A00D53C3E /* InsetMapView.swift */,
+				29DD0D102F1D7F1F00FD0093 /* ExternalWeblinkView.swift */,
 			);
 			path = Component;
 			sourceTree = "<group>";
@@ -276,6 +279,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				29DD0D112F1D7F1F00FD0093 /* ExternalWeblinkView.swift in Sources */,
 				291B4CCE2E7DADB4008528AE /* AfricaAppApp.swift in Sources */,
 				293163312ED113BB003DCED2 /* AnimalListItemView.swift in Sources */,
 				291B4CF82E7DB1C1008528AE /* MainView.swift in Sources */,

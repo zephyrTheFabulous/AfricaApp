@@ -42,7 +42,7 @@ struct InsetMapView: View {
           )
         } //: NAV
         .padding(12)
-      }
+      } //: OVERLAY
       .frame(height: 256)
       .clipShape(.rect(cornerRadius: 12))
   }
