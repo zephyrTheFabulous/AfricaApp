@@ -13,7 +13,7 @@ struct VideoListItem: View {
     var body: some View {
       HStack(alignment: .center, spacing: 10)  {
         ZStack {
-          Image("video-\(video.id)")
+          Image(video.thumbnail)
             .resizable()
             .scaledToFit()
             .frame(height: 80)
