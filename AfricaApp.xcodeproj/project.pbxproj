@@ -41,6 +41,7 @@
 		29BB2C012F1FE613008A3493 /* VideoModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29BB2C002F1FE613008A3493 /* VideoModel.swift */; };
 		29BB2C032F1FE6A8008A3493 /* VideoListItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29BB2C022F1FE6A8008A3493 /* VideoListItemView.swift */; };
 		29DD0D112F1D7F1F00FD0093 /* ExternalWeblinkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29DD0D102F1D7F1F00FD0093 /* ExternalWeblinkView.swift */; };
+		29E2FE9A2F2031BA00B90603 /* VideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29E2FE992F2031BA00B90603 /* VideoPlayerView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -80,6 +81,7 @@
 		29BB2C002F1FE613008A3493 /* VideoModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoModel.swift; sourceTree = "<group>"; };
 		29BB2C022F1FE6A8008A3493 /* VideoListItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoListItemView.swift; sourceTree = "<group>"; };
 		29DD0D102F1D7F1F00FD0093 /* ExternalWeblinkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalWeblinkView.swift; sourceTree = "<group>"; };
+		29E2FE992F2031BA00B90603 /* VideoPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -105,6 +107,7 @@
 				29024C602EDE2B2A00D53C3E /* InsetMapView.swift */,
 				29DD0D102F1D7F1F00FD0093 /* ExternalWeblinkView.swift */,
 				29BB2C022F1FE6A8008A3493 /* VideoListItemView.swift */,
+				29E2FE992F2031BA00B90603 /* VideoPlayerView.swift */,
 			);
 			path = Component;
 			sourceTree = "<group>";
@@ -301,6 +304,7 @@
 				29BB2C012F1FE613008A3493 /* VideoModel.swift in Sources */,
 				291B4CF62E7DB1B3008528AE /* GalleryView.swift in Sources */,
 				295DCCC82ED6447F007C8E88 /* InsetGalleryView.swift in Sources */,
+				29E2FE9A2F2031BA00B90603 /* VideoPlayerView.swift in Sources */,
 				29BB2C032F1FE6A8008A3493 /* VideoListItemView.swift in Sources */,
 				290F80F72ECF755000A7B000 /* CodableBundleExtension.swift in Sources */,
 				295DCCC62ED6430E007C8E88 /* HeadingView.swift in Sources */,
