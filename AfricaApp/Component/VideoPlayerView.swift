@@ -10,7 +10,11 @@ import AVKit
 
 struct VideoPlayerView: View {
     var body: some View {
-      VideoPlayer(player: AVPlayer(url: Bundle.main.url(forResource: "cheetah", withExtension: "mp4")!))
+      // was
+//      VideoPlayer(player: AVPlayer(url: Bundle.main.url(forResource: "cheetah", withExtension: "mp4")!))
+
+      // become(now autoplays)
+      VideoPlayer(player: playVideo(fileName: "cheetah", fileFormat: "mp4"))
     }
 }
 

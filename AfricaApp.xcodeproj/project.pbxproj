@@ -42,6 +42,7 @@
 		29BB2C032F1FE6A8008A3493 /* VideoListItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29BB2C022F1FE6A8008A3493 /* VideoListItemView.swift */; };
 		29DD0D112F1D7F1F00FD0093 /* ExternalWeblinkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29DD0D102F1D7F1F00FD0093 /* ExternalWeblinkView.swift */; };
 		29E2FE9A2F2031BA00B90603 /* VideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29E2FE992F2031BA00B90603 /* VideoPlayerView.swift */; };
+		29E2FE9C2F2033F200B90603 /* VideoPlayerHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29E2FE9B2F2033F200B90603 /* VideoPlayerHelper.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -82,6 +83,7 @@
 		29BB2C022F1FE6A8008A3493 /* VideoListItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoListItemView.swift; sourceTree = "<group>"; };
 		29DD0D102F1D7F1F00FD0093 /* ExternalWeblinkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalWeblinkView.swift; sourceTree = "<group>"; };
 		29E2FE992F2031BA00B90603 /* VideoPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerView.swift; sourceTree = "<group>"; };
+		29E2FE9B2F2033F200B90603 /* VideoPlayerHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerHelper.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -116,6 +118,7 @@
 			isa = PBXGroup;
 			children = (
 				290F80F62ECF755000A7B000 /* CodableBundleExtension.swift */,
+				29E2FE9B2F2033F200B90603 /* VideoPlayerHelper.swift */,
 			);
 			path = Extension;
 			sourceTree = "<group>";
@@ -298,6 +301,7 @@
 				295DCCC42ED63F41007C8E88 /* AnimalDetailView.swift in Sources */,
 				293163332ED11644003DCED2 /* AnimalModel.swift in Sources */,
 				291B4CF42E7DB1A8008528AE /* MapView.swift in Sources */,
+				29E2FE9C2F2033F200B90603 /* VideoPlayerHelper.swift in Sources */,
 				29024C612EDE2B2A00D53C3E /* InsetMapView.swift in Sources */,
 				291B4CCF2E7DADB4008528AE /* ContentView.swift in Sources */,
 				291B4CF22E7DB193008528AE /* VideoListView.swift in Sources */,
