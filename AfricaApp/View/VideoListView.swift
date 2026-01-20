@@ -14,8 +14,10 @@ struct VideoListView: View {
     var body: some View {
       NavigationStack {
         List(videos) { item in
-          VideoListItemView(video: item)
-          .padding(.vertical, 8)
+          NavigationLink(destination: VideoPlayerView(videoSelected: item.id, videoTitle: item.name)) {
+            VideoListItemView(video: item)
+              .padding(.vertical, 8)
+          }
         } //: LIST
         .listStyle(.inset)
         .navigationTitle("Videos")

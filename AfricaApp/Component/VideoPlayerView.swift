@@ -17,12 +17,29 @@ struct VideoPlayerView: View {
 //      VideoPlayer(player: AVPlayer(url: Bundle.main.url(forResource: "cheetah", withExtension: "mp4")!))
 
       // become(now autoplays)
-      VideoPlayer(player: playVideo(fileName: videoSelected, fileFormat: "mp4"))
+      VStack {
+        VideoPlayer(player: playVideo(fileName: videoSelected, fileFormat: "mp4")) {
+//          Text(videoTitle)
+        }
+        .overlay (alignment: .topLeading)  {
+          Image("logo")
+            .resizable()
+            .scaledToFit()
+            .frame(width: 32, height: 32)
+          .padding(.top, 6)
+          .padding(.horizontal, 8)
+        }
+      }//:VS
+      .tint(.accent)
+      .navigationTitle(videoTitle)
+      .navigationBarTitleDisplayMode(.inline)
     }
 }
 
 #Preview {
   let videos: [Video] = Bundle.main.decode("videos.json")
 
-  VideoPlayerView(videoSelected: "lion", videoTitle: "Lion")
+  NavigationStack {
+    VideoPlayerView(videoSelected: "lion", videoTitle: "Lion")
+  }
 }
