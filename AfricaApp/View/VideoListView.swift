@@ -9,6 +9,7 @@ import SwiftUI
 
 struct VideoListView: View {
   @State var videos: [Video] = Bundle.main.decode("videos.json") // add State to shuffle the list
+  let hapticImpact = UIImpactFeedbackGenerator(style: .medium)
 
     var body: some View {
       NavigationStack {
@@ -23,6 +24,7 @@ struct VideoListView: View {
           ToolbarItem(placement: .topBarTrailing) {
             Button {
               videos.shuffle()
+              hapticImpact.impactOccurred()
             } label: {
               Image(systemName: "arrow.2.squarepath")
             }
