@@ -9,15 +9,20 @@ import SwiftUI
 import AVKit
 
 struct VideoPlayerView: View {
+  var videoSelected: String
+  var videoTitle: String
+
     var body: some View {
       // was
 //      VideoPlayer(player: AVPlayer(url: Bundle.main.url(forResource: "cheetah", withExtension: "mp4")!))
 
       // become(now autoplays)
-      VideoPlayer(player: playVideo(fileName: "cheetah", fileFormat: "mp4"))
+      VideoPlayer(player: playVideo(fileName: videoSelected, fileFormat: "mp4"))
     }
 }
 
 #Preview {
-    VideoPlayerView()
+  let videos: [Video] = Bundle.main.decode("videos.json")
+
+  VideoPlayerView(videoSelected: "lion", videoTitle: "Lion")
 }
