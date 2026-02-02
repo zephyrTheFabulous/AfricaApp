@@ -1,27 +1,41 @@
-//
-//  GalleryView.swift
-//  AfricaApp
-//
-//  Created by Anthony on 19/9/25.
-//
+  //
+  //  GalleryView.swift
+  //  AfricaApp
+  //
+  //  Created by Anthony on 19/9/25.
+  //
 
 import SwiftUI
 
 struct GalleryView: View {
-  //MARK: - PROPERTIES
+    //MARK: - PROPERTIES
+  @State private var selectedAnimal: String = "lion"
+
   let animals: [Animal] = Bundle.main.decode("animals.json")
 
-  // SIMPLE GRID
-  let gridLayout: [GridItem] = [
-    GridItem(.flexible()),
-    GridItem(.flexible()),
-    GridItem(.flexible())
-  ]
+    // 1.SIMPLE GRID
+    //  let gridLayout: [GridItem] = [
+    //    GridItem(.flexible()),
+    //    GridItem(.flexible()),
+    //    GridItem(.flexible())
+    //  ]
 
-  //MARK: - BODY
-    var body: some View {
-      ScrollView (.vertical) {
-        //MARK: - GRID
+    // 2.EFICIENT GRID
+  let gridLayout: [GridItem] = Array(repeating: GridItem(.flexible()), count: 3)
+
+    //MARK: - BODY
+  var body: some View {
+    ScrollView (.vertical) {
+      VStack (alignment: .center, spacing: 30)  {
+        //MARK: - IMAGE
+        Image(selectedAnimal)
+          .resizable()
+          .scaledToFit()
+          .clipShape(Circle())
+          .overlay(
+            Circle().stroke(.white, lineWidth: 8)
+          )
+          //MARK: - GRID
         LazyVGrid(
           columns: gridLayout,
           alignment: .center,
@@ -30,19 +44,24 @@ struct GalleryView: View {
               Image(item.image)
                 .resizable()
                 .scaledToFit()
-              .clipShape(Circle())
-              .overlay(
-                Circle().stroke(.white, lineWidth: 1)
-              )
+                .clipShape(Circle())
+                .overlay(
+                  Circle().stroke(.white, lineWidth: 1)
+                )
+                .onTapGesture {
+                  selectedAnimal = item.image
+                }
             }
-
-          }
-        } //: SCROLL
-      .frame(maxWidth: .infinity, maxHeight: .infinity)
-//      .background(MotionAnimationView())
-    }
+          } //: GRID
+      } //: VS
+      .padding(.horizontal, 10)
+      .padding(.vertical, 50)
+    } //: SCROLL
+    .frame(maxWidth: .infinity, maxHeight: .infinity)
+      //      .background(MotionAnimationView())
+  }
 }
 
 #Preview {
-    GalleryView()
+  GalleryView()
 }
