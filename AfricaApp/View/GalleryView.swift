@@ -12,6 +12,7 @@ struct GalleryView: View {
   @State private var selectedAnimal: String = "lion"
 
   let animals: [Animal] = Bundle.main.decode("animals.json")
+  let haptics = UIImpactFeedbackGenerator(style: .medium)
 
     // 1.SIMPLE GRID
     //  let gridLayout: [GridItem] = [
@@ -48,7 +49,9 @@ struct GalleryView: View {
         Slider(value: $gridColumn, in: 2...4, step: 1)
           .padding(.horizontal, 16)
           .onChange(of: gridColumn) { _, _ in
-            gridSwitch()
+            withAnimation {
+              gridSwitch()
+            }
           }
 
           //MARK: - GRID
@@ -66,6 +69,7 @@ struct GalleryView: View {
                 )
                 .onTapGesture {
                   selectedAnimal = item.image
+                  haptics.impactOccurred()
                 }
             }
           } //: GRID
