@@ -21,13 +21,21 @@ struct GalleryView: View {
     //  ]
 
     // 2.EFICIENT GRID
-  let gridLayout: [GridItem] = Array(repeating: GridItem(.flexible()), count: 3)
+    //  let gridLayout: [GridItem] = Array(repeating: GridItem(.flexible()), count: 3)
+
+    // 3.DYNAMIC GRID
+  @State private var gridLayout: [GridItem] = [GridItem(.flexible())]
+  @State private var gridColumn: Double = 3.0
+
+  func gridSwitch() {
+    gridLayout = Array(repeating: .init(.flexible()), count: Int(gridColumn))
+  }
 
     //MARK: - BODY
   var body: some View {
     ScrollView (.vertical) {
       VStack (alignment: .center, spacing: 30)  {
-        //MARK: - IMAGE
+          //MARK: - IMAGE
         Image(selectedAnimal)
           .resizable()
           .scaledToFit()
@@ -35,6 +43,14 @@ struct GalleryView: View {
           .overlay(
             Circle().stroke(.white, lineWidth: 8)
           )
+
+          //MARK: - SLIDER
+        Slider(value: $gridColumn, in: 2...4, step: 1)
+          .padding(.horizontal, 16)
+          .onChange(of: gridColumn) { _, _ in
+            gridSwitch()
+          }
+
           //MARK: - GRID
         LazyVGrid(
           columns: gridLayout,
@@ -53,6 +69,9 @@ struct GalleryView: View {
                 }
             }
           } //: GRID
+          .onAppear {
+            gridSwitch()
+          }
       } //: VS
       .padding(.horizontal, 10)
       .padding(.vertical, 50)
