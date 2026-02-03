@@ -12,27 +12,47 @@ struct ContentView: View {
   let haptics = UIImpactFeedbackGenerator(style: .medium)
 
   @State private var isGridViewActive = false
+  let gridLayout: [GridItem] = Array(repeating: GridItem(.flexible()), count: 2)
 
 
   var body: some View {
     NavigationStack {
-      List {
-        CoverImageView()
-          .frame(height: 300)
-          .listRowInsets(EdgeInsets(.zero))
+      Group { // for toolbar to be shared by list and grid
+        if !isGridViewActive{
+          List {
+            CoverImageView()
+              .frame(height: 300)
+              .listRowInsets(EdgeInsets(.zero))
 
-        ForEach(animals) { animal in
-          NavigationLink(destination: AnimalDetailView(animal: animal)) {
-            AnimalListItemView(animal: animal)
-          }
-        }
-      } //: LIST
+            ForEach(animals) { animal in
+              NavigationLink(destination: AnimalDetailView(animal: animal)) {
+                AnimalListItemView(animal: animal)
+              }
+            }
+          } //: LIST
+        } else {
+          ScrollView {
+            LazyVGrid (
+              columns: gridLayout,
+              alignment: .center,
+              spacing: 10) {
+                ForEach(animals) { animal in
+                  NavigationLink(destination: AnimalDetailView(animal: animal)) {
+                    AnimalGridItemView(animal: animal)
+                  } //: LINK
+                }
+              } //: GRID
+              .padding()
+
+          } //: SCROLL
+        } //: CONDITION
+      } //: GROUP
       .navigationTitle("Africa")
       .navigationBarTitleDisplayMode(.large)
       .toolbar {
         ToolbarItem(placement: .topBarTrailing) {
           HStack(spacing: 16) {
-            // LIST
+              // LIST
             Button {
               isGridViewActive = false
               haptics.impactOccurred()
@@ -42,7 +62,7 @@ struct ContentView: View {
                 .foregroundStyle(isGridViewActive ? .primary : Color.accent)
             }
 
-            // GRID
+              // GRID
             Button {
               isGridViewActive = true
               haptics.impactOccurred()

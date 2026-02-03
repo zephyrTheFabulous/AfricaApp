@@ -13,7 +13,6 @@ struct AnimalDetailView: View {
   var body: some View {
     ScrollView(.vertical) {
       VStack (alignment: .center, spacing: 20) {
-        Text("Hello, World!")
         // HERO IMAGE
         Image(animal.image)
           .resizable()
